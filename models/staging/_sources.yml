@@ -1,6 +1,6 @@
 version: 2
 sources:
-  - name: 
+  - name: retail_raw
     database: DBT_REALTIME_LAB
     schema: RAW
     tables:

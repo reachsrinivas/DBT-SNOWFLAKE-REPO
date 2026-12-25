@@ -8,8 +8,12 @@ macro-paths: ['macros']
 test-paths: ['tests']
 models:
   realtime_retails:
-    staging: {materialized: view}
-    intermediate: {metrialized: view}
-    marts: {materialized: table}
-    strategies: {materialized: incremental}
+    staging: 
+      +materialized: view
+    intermediate: 
+      +materialized: view
+    marts: 
+      +materialized: table
+    strategies: 
+      +materialized: incremental
     
