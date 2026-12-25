@@ -1,3 +1,15 @@
-name: "dbt_first_project"
-model-paths: ["models"]
-seed-paths: ["custom-seeds"]
+name: realtime_retail
+version: '1.0.0'
+config-version: 2
+profile: realtime _retail
+model-paths: ['models']
+snapshot-paths: ['snapshots']
+macro-paths: ['macros']
+test-paths: ['tests']
+models:
+  realtime_retails:
+    staging: {materialized: view}
+    intermediate: {metrialized: view}
+    marts: {materialized: table}
+    strategies: {materialized: incremental}
+    

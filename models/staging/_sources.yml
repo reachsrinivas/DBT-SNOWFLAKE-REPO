@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: 
+    database: DBT_REALTIME_LAB
+    schema: RAW
+    tables:
+      - name: CUSTOMERS
+      - name: PRODUCTS
+      - name: ORDERS
+      - name: ORDER_ITEMS
+      - name: PAYMENTS
+      - name: SHIPMENTS
+      - name: REFUNDS
+      - name: FX_RATES
